@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0077cc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#005fa3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffaa00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e68a00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Geometric Symbol -->
+  <g transform="translate(140, 50) scale(0.6)">
+    <!-- Top Left Triangle (Blue) -->
+    <path d="M0,0 L100,50 L0,100 Z" fill="url(#blueGrad)" />
+    
+    <!-- Top Right Triangle (Orange) -->
+    <path d="M200,0 L100,50 L200,100 Z" fill="url(#orangeGrad)" />
+    
+    <!-- Bottom Left Triangle (Orange) -->
+    <path d="M0,100 L100,150 L0,200 Z" fill="url(#orangeGrad)" />
+    
+    <!-- Bottom Right Triangle (Blue) -->
+    <path d="M200,100 L100,150 L200,200 Z" fill="url(#blueGrad)" />
+    
+    <!-- Center Overlap Effect (Optional Shadows for depth) -->
+    <path d="M100,50 L0,100 L100,150 L200,100 Z" fill="none" stroke="white" stroke-width="2" opacity="0.1" />
+  </g>
+
+  <!-- Text: AMBANI CASHEWS -->
+  <text x="200" y="230" font-family="'Inter', 'Poppins', sans-serif" font-weight="900" font-size="32" text-anchor="middle" letter-spacing="1" fill="#005fa3">AMBANI CASHEWS</text>
+  
+  <!-- Subtext: PREMIUM QUALITY -->
+  <text x="200" y="260" font-family="'Inter', 'Poppins', sans-serif" font-weight="600" font-size="12" text-anchor="middle" letter-spacing="6" fill="#333333">PREMIUM QUALITY</text>
+</svg>
