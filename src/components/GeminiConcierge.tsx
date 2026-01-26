@@ -28,7 +28,7 @@ const GeminiConcierge: React.FC = () => {
 
     try {
       // Fix: Always initialize with named parameter and process.env.API_KEY
-      const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+      const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
       const catalogInfo = PRODUCTS.map(p => `${p.name} (${p.category} - ${p.subcategory}): ${p.pricePerKg ? '₹' + p.pricePerKg : 'Price on request'}`).join(', ');
 
       // Fix: Using correct model, systemInstruction, and simplified contents according to GenAI SDK guidelines.
