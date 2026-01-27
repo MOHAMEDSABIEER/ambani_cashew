@@ -35,7 +35,7 @@ const Shop: React.FC = () => {
   const filteredProducts = useMemo(() => {
     let result = [...products];
     if (categoryParam !== 'all') {
-      result = result.filter(p => p.category === categoryParam);
+      result = result.filter(p => p.category.toLowerCase() === categoryParam.toLowerCase());
     }
     if (queryParam) {
       const q = queryParam.toLowerCase();

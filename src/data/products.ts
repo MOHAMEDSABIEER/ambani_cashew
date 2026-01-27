@@ -244,7 +244,7 @@ export const PRODUCTS: RawProduct[] = [
   {
     id: "almonds-california-plain",
     name: "Almonds",
-    category: "Cashew",
+    category: "Almond",
     subcategory: "Plain",
     pricePerKg: 800,
     weights: ["50g", "100g", "250g", "500g", "1kg"],

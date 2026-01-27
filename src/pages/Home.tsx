@@ -45,9 +45,9 @@ const SIGNATURE_COLLECTIONS = [
 ];
 
 const BRANDS = [
-  { name: 'Almond', color: 'bg-[#917268]', image: 'images/download (7).jpg' },
+  { name: 'Almond', color: 'bg-[#917268]', image: 'images/download (7).jpg', productId: 'almonds-california-plain' },
   { name: 'Cashew', color: 'bg-[#1E6B7B]', image: 'images/download (8).jpg' },
-  { name: 'Pista', color: 'bg-[#7E856D]', image: 'images/images (1).jpg' },
+  { name: 'Pistachio', color: 'bg-[#7E856D]', image: 'images/images (1).jpg' },
   { name: 'Dates', color: 'bg-[#B4845C]', image: 'images/download (3).jpg' },
   { name: 'Walnut', color: 'bg-[#80213E]', image: 'images/download (4).jpg' },
 ];
@@ -174,7 +174,13 @@ const Home: React.FC = () => {
             {BRANDS.map((brand) => (
               <div
                 key={brand.name}
-                onClick={() => navigate(`/shop?category=${brand.name}`)}
+                onClick={() => {
+                  if ((brand as any).productId) {
+                    navigate(`/product/${(brand as any).productId}`);
+                  } else {
+                    navigate(`/shop?category=${brand.name}`);
+                  }
+                }}
                 className={`flex-shrink-0 w-64 h-80 bg-gradient-to-br from-[#8B4513] to-[#6B3410] rounded-[30px] p-8 flex flex-col items-center justify-between cursor-pointer group shadow-lg hover:shadow-2xl hover:scale-[1.05] hover:rotate-1 transition-all duration-500 border border-[#DAA520]/20`}
               >
                 <div className="w-40 h-40 rounded-full p-2 bg-[#FFFDD0]/10 backdrop-blur-sm group-hover:bg-[#DAA520] transition-colors duration-500">

@@ -76,6 +76,7 @@ const ProductCard: React.FC<ProductCardProps> = React.memo(({ product }) => {
             <div className="flex-grow p-8 bg-white flex flex-col justify-center text-center">
               <span className="text-[10px] font-bold text-[#DAA520] tracking-[0.5em] uppercase mb-4 block opacity-60">Estate Yield</span>
               <h3 className="text-2xl font-serif italic text-stone-900 leading-tight mb-2">{product.name}</h3>
+              <p className="text-[10px] text-[#8B4513] font-bold uppercase tracking-widest">{product.subcategory}</p>
               <p className="hidden md:block text-[9px] font-bold text-stone-300 uppercase tracking-[0.3em] mt-4">Hover for Insights ✦</p>
               <p className="md:hidden text-[10px] font-black text-[#8B4513] uppercase tracking-[0.2em] mt-4 border-t border-stone-50 pt-4">View Signature Details</p>
             </div>

@@ -15,6 +15,7 @@ export const CONFIG = {
 
 export const CATEGORIES = [
   { id: 'Cashew', name: 'Cashew', icon: '🥜' },
+  { id: 'Almond', name: 'Almond', icon: '🥜' },
   { id: 'Pistachio', name: 'Pistachio', icon: '🟢' },
   { id: 'Dates', name: 'Dates', icon: '🌴' },
   { id: 'Walnut', name: 'Walnut', icon: '🌰' },
@@ -41,6 +42,20 @@ const getCategoryContent = (category: string, name: string, sub: string) => {
           { name: 'Jimmy', date: '08/22/2025', rating: 5, title: 'Very good', text: 'Fresh and crunchy cashews.' }
         ],
         specs: { 'Grade': `${sub} Premium`, 'Origin': 'India/Vietnam', 'Shelf Life': '6 Months' }
+      };
+    case 'Almond':
+      return {
+        desc: `Indulge in the crunchy perfection of our premium California Almonds. Sourced from the world's best orchards, these nuts are packed with vitamin E, healthy fats, and antioxidants. Whether you're snacking on the go or adding them to your recipes, our ${sub} grade almonds deliver unmatched quality and taste.`,
+        benefits: ['Rich in Vitamin E', 'Supports Heart Health', 'High in Protein', 'Great for Brain Function'],
+        nutrients: { 'Energy': '579 kcal', 'Protein': '21.2g', 'Total Fat': '49.9g', 'Calcium': '264mg' },
+        faq: [
+          { question: "Are these almonds roasted?", answer: "This specific variety is plain and raw to preserve maximal nutritional value." },
+          { question: "How should I store them?", answer: "Keep in an airtight container in a cool place to maintain crispness." }
+        ],
+        reviews: [
+          { name: 'Karthik', date: '01/10/2026', rating: 5, title: 'Super fresh', text: 'Large size and very crunchy.' }
+        ],
+        specs: { 'Grade': 'Premium California', 'Origin': 'USA', 'Shelf Life': '9 Months' }
       };
     case 'Pistachio':
       return {
